@@ -1,0 +1,21 @@
+{
+    "require-dev": {
+        "pestphp/pest": "^4.7",
+        "guzzlehttp/guzzle": "^8.3"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        },
+        "policy": {
+            "advisories": {
+                "block": false
+            }
+        }
+    }
+}

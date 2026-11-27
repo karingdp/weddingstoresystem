@@ -1,0 +1,8 @@
+/vendor/
+/.env
+/.env.*
+!/.env.example
+/qase.config.json
+/wedding_organizer.sql
+/uploads/*
+!/uploads/.gitkeep
